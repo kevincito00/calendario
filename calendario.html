@@ -103,7 +103,7 @@ var NOMBRE = "Para la caprichosa";
 var FIRMA = "Te quiero";
 var SORPRESAS = [
  ["💌","Cuenta atrás","Cada vez nos queda menos para vernos otra vez, pero cada día tendrás que conseguir una letra distinta hasta que logres la clave para la sorpresa final. La letra que acabas de conseguir es C."],
- ["🎀","Menos de 20 dias","La letra que acabas de desbloquear es L, de LOCA pero aunque lo estés sabes que me gusta"],
+ ["🎀","Menos de 20 dias","La letra que acabas de desbloquear es L, de LOCA que a pesar de que lo estés sabes que me gusta mucho"],
  ["🌴","Recuerdo de Canarias","Canarias contigo: sol, mar y la sensación de que no me faltaba nada."],
  ["🎵","Tu canción","Pon una canción que te recuerde a mí y escúchala hoy pensando en nosotros."],
  ["📸","Foto del día","Busca tu foto favorita de los dos y ponla de fondo de pantalla hoy. Yo ya lo hice con la mía."],
@@ -178,7 +178,7 @@ document.getElementById("modal").onclick = function(e){ if (e.target === this) t
 window.addEventListener("hashchange", function(){ preview = location.hash === "#preview"; render(); });
 // minijuegos: [tipo, parámetro, instrucción]  (tipos: tap, hold, scratch, memory, catch, order, slide)
 var GAMES = [
-["hangman","PECERA","Adivina la palabra: ¿Que te digo cuando te suena la tripa?"],["tap",20,"Toca el corazón hasta que explote"],["catch",5,"Atrapa 5 copos antes de que se escapen"],["hold",2,"Mantén pulsado el muñeco de nieve"],["scratch",0,"Rasca para descubrir qué hay debajo"],
+["hangman","PECERA","Adivina la palabra: ¿Que te digo cuando te suena la tripa?"],["tap",30,"Toca el corazón hasta que explote"],["catch",5,"Atrapa 5 copos antes de que se escapen"],["hold",2,"Mantén pulsado el muñeco de nieve"],["scratch",0,"Rasca para descubrir qué hay debajo"],
 ["memory",3,"Encuentra las parejas"],["catch",5,"Atrapa 5 copos antes de que se escapen"],["order","REGALO","Ordena las letras y forma la palabra 🎁"],["tap",12,"Toca el corazón hasta que explote"],["hold",3,"Mantén pulsado para derretir el hielo"],
 ["scratch",0,"Rasca para descubrir qué hay debajo"],["order",6,"Toca los números en orden, del 1 al 6"],["memory",4,"Encuentra las parejas"],["catch",7,"Atrapa 7 copos antes de que se escapen"],["slide",0,"Desliza hasta el final para abrir 🔓"],
 ["order","TURRON","Ordena las letras y forma la palabra 🍫"],["tap",15,"Toca el corazón hasta que explote"],["memory",3,"Encuentra las parejas"],["hold",4,"Mantén pulsado para encender las luces"],["tap",20,"El gran día: toca el corazón hasta que explote"]
