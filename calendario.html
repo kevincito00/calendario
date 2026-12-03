@@ -179,7 +179,7 @@ window.addEventListener("hashchange", function(){ preview = location.hash === "#
 // minijuegos: [tipo, parámetro, instrucción]  (tipos: tap, hold, scratch, memory, catch, order, slide)
 var GAMES = [
 ["hangman","PECERA","Adivina la palabra: ¿Que te digo cuando te suena la tripa?"],["tap",30,"Toca el corazón hasta que explote"],["catch",5,"Atrapa 5 copos antes de que se escapen"],["quiz",[
-  ["¿Eres una caprichosa?",["Yo? Pero que dices soplapollas","Sí y si no te gusta ya sabes","La que más en este mundo pero te encanta"],0,1,2],
+  ["¿Eres una caprichosa?",["Yo? Pero que dices soplapollas","Sí y si no te gusta ya sabes","La que más en este mundo pero te encanta"],2],
   ["¿Cuánto piensas que me gustas ?",["Nada, mientes como todos los onvres🤬","Poco, no me quieres y me tratas mal🥺","Mucho muchisimo porque me cuidas como a un bebé👶🏻"],2],
   ["Termina la frase: Cuando me enfado le digo",["Qué guapo eres, te quiero mucho","Es que hoy te estás portando un poco mal","Te hago un zapatico pero en la cara y con tacones"],1]
 ],"Responde bien las 3 preguntas"],["scratch",0,"Rasca para descubrir qué hay debajo"],
@@ -352,7 +352,7 @@ G.order = function(el, p, win){
           setTimeout(function(){
             i++;
             if (i < qs.length) show();
-            else { el.innerHTML = ""; el.appendChild(mk("p", "frase", "¡Las 3 bien! Qué bien me conoces ❤️")); win(2800); }
+            else { el.innerHTML = ""; el.appendChild(mk("p", "frase", "¡Las 3 bien!Anda que no te las sabías ya ")); win(2800); }
           }, 700);
         } else {
           b.disabled = true; b.style.opacity = ".35";
