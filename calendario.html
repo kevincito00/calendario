@@ -105,7 +105,7 @@ var SORPRESAS = [
  ["💌","Cuenta atrás","Cada vez nos queda menos para vernos otra vez, pero cada día tendrás que conseguir una letra distinta hasta que logres la clave para la sorpresa final. La letra que acabas de conseguir es C."],
  ["🎀","Menos de 20 dias","La letra que acabas de desbloquear es L, de LOCA que a pesar de que lo estés sabes que me gusta mucho"],
  ["🦒","Ya tendrías que estar durmiendo","Es tarde y aquí estás otro día esperando pero cuando llegues al último dia habrá valido la pena. Hoy vas a tener que mandar un audio de buenas noches para conseguir la 3ª letra ajajaj por listilla"],
- ["🎵","Día 4",""],
+ ["🎵","Día 4","Has acertado todas las preguntas pero como no cumpliste lo del día anterior hoy toca castigo... Asi que si cumples lo de ayer sabrás la letra pero para la de hoy tendrás que buscar alguna solución🙄"],
  ["📸","Foto del día","Busca tu foto favorita de los dos y ponla de fondo de pantalla hoy. Yo ya lo hice con la mía."],
  ["☕","Plan de cafés","Cuando nos veamos, el primer café lo invito yo y tú eliges el sitio."],
  ["💬","Lo que más me gusta","Me encanta cómo haces que cualquier día normal parezca especial."],
@@ -179,9 +179,9 @@ window.addEventListener("hashchange", function(){ preview = location.hash === "#
 // minijuegos: [tipo, parámetro, instrucción]  (tipos: tap, hold, scratch, memory, catch, order, slide)
 var GAMES = [
 ["hangman","PECERA","Adivina la palabra: ¿Que te digo cuando te suena la tripa?"],["tap",30,"Toca el corazón hasta que explote"],["catch",5,"Atrapa 5 copos antes de que se escapen"],["quiz",[
-  ["¿Dónde nos conocimos?",["En la playa","En una cafetería","En una fiesta"],1],
-  ["¿Cuál es mi comida favorita?",["Pizza","Sushi","Pasta"],0],
-  ["¿Qué fue lo primero que pensé de ti?",["Qué guapa","Qué graciosa","Qué lista"],0]
+  ["¿Eres una caprichosa?",["Yo? Pero que dices soplapollas","Sí y si no te gusta ya sabes","La que más en este mundo pero te encanta"],1,2,3],
+  ["¿Cuánto piensas que me gustas ?",["Nada, mientes como todos los onvres🤬","Poco, no me quieres y me tratas mal🥺","Mucho muchisimo porque me cuidas como a un bebé👶🏻"],3],
+  ["Termina la frase: Cuando me enfado le digo",["Qué guapo eres, te quiero mucho","Es que hoy te estás portando un poco mal","Te hago un zapatico pero en la cara y con tacones"],2]
 ],"Responde bien las 3 preguntas"],["scratch",0,"Rasca para descubrir qué hay debajo"],
 ["memory",3,"Encuentra las parejas"],["catch",5,"Atrapa 5 copos antes de que se escapen"],["order","REGALO","Ordena las letras y forma la palabra 🎁"],["tap",12,"Toca el corazón hasta que explote"],["hold",3,"Mantén pulsado para derretir el hielo"],
 ["scratch",0,"Rasca para descubrir qué hay debajo"],["order",6,"Toca los números en orden, del 1 al 6"],["memory",4,"Encuentra las parejas"],["catch",7,"Atrapa 7 copos antes de que se escapen"],["slide",0,"Desliza hasta el final para abrir 🔓"],
