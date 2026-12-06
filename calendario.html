@@ -108,7 +108,7 @@ var SORPRESAS = [
  ["🥜","Mandona","Has acertado todas las preguntas pero como no cumpliste lo del día anterior hoy toca castigo... Asi que si cumples lo de ayer sabrás la letra pero para la de hoy tendrás que buscar alguna solución🙄"],
  ["☃️","Zapatico","Hoy tienes que hacer zapatico o no hay letra"],
  ["🍣","Niña zurraspa","Cada día te portas más mal pero bueno te dejo otra pista más. Para averiguar la letra de hoy tienes que buscar la posición que corresponde en el abecedario al día de cumpleaños de la niña zurraspilla... "],
- ["💬","La enfermita","Bueno hoy que estás malita no te voy a pedir ninguna condición pq te tienes que curar y ponerte buena( más de lo que estás) y cono vas de sabelotodo y no necesitas más letras tampoco te las voy a dar pero no olvides la palabra"],
+ ["💊","La enfermita","Bueno hoy que estás malita no te voy a pedir ninguna condición pq te tienes que curar y ponerte buena( más de lo que estás) y como vas de sabelotodo y no necesitas más letras tampoco te las voy a dar pero no olvides la palabra"],
  ["🎬","Peli de Navidad","Tenemos pendiente una peli navideña, manta y chocolate caliente. Tú eliges la peli."],
  ["🍫","Cupón de chocolate","Vale por un chocolate caliente con todos los extras que quieras. Canjeable en Navidad."],
  ["✈️","Próxima aventura","Ya estoy pensando en el siguiente viaje. ¿Adónde te gustaría ir? Piénsalo y me lo cuentas."],
@@ -186,7 +186,7 @@ var GAMES = [
 ],"Responde bien las 3 preguntas"],["scratch",FOTO5,"Rasca para descubrir qué hay debajo"],
 ["memory",3,"Encuentra las parejas"],["quiz",[
   ["¿Qué te gusta más hacer cuando te enfadas?",["No me enfado, me enfadas tu soplapollas","Pasar de mí como si fuera un gusano 🐛","Hablarme mal y culparme de todo"],2],
-  ["¿Por qué crees que te sigo siempre lo guapa que estás ?",["Pq eres un mentiroso, mientes como todos los onvres🤬","Porque lo soy y punto","Porque tienes la realidad distorsionada"],1],
+  ["¿Por qué crees que te digo siempre lo guapa que estás ?",["Pq eres un mentiroso, mientes como todos los onvres🤬","Porque lo soy y punto","Porque tienes la realidad distorsionada"],1],
   ["Termina la frase: Me gusta cuando...",["Me vacilas y me pones de mala hostia","Me das muchos besos en la frente y por toda la cara","Obedeces y cumples lo que te digo sin quejas pq soy una dictadora"],1,2]
 ],"Responde bien las 3 preguntas"],["order","REGALO","Ordena las letras y forma la palabra 🎁"],["tap",12,"Toca el corazón hasta que explote"],["hold",3,"Mantén pulsado para derretir el hielo"],
 ["scratch",0,"Rasca para descubrir qué hay debajo"],["order",6,"Toca los números en orden, del 1 al 6"],["memory",4,"Encuentra las parejas"],["catch",7,"Atrapa 7 copos antes de que se escapen"],["slide",0,"Desliza hasta el final para abrir 🔓"],
@@ -358,8 +358,8 @@ G.quiz = function(el, qs, win){
           setTimeout(function(){
             i++;
             if (i < qs.length) show();
-            else { el.innerHTML = ""; el.appendChild(mk("p", "frase", "¡Las 3 bien!Anda que no te las sabías ya ")); win(2800); }
-          }, 700);
+            else { el.innerHTML = ""; el.appendChild(mk("p", "frase", "La última pregunta podía ser tambien la 3ª respuesta pero no me dejaba ponerlo xd")); win(2800); }
+          }, 1000);
         } else {
           b.disabled = true; b.style.opacity = ".35";
           b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake");
